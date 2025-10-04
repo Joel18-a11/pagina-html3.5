@@ -1,0 +1,451 @@
+/* Reset y estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importar fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Cinzel:wght@400;500;600&display=swap');
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Contenedor principal */
+#contenedor {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    width: 100%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+#logo {
+    background-color: #FFD700;
+    width: 200px;
+    height: 150px;
+    float: left;
+    border-right: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo img {
+    max-width: 200px;
+    max-height: 190px;
+    border-radius: 5px;
+    transition: transform 0.8s ease;
+}
+
+#logo img:hover {
+    transform: rotate(360deg);
+}
+
+#slogan {
+    background-color: #f3f712;
+    width: calc(100% - 200px);
+    height: 150px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #000000;
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Navegación */
+nav {
+    background-color: #2529e9;
+    padding: 15px 0;
+    text-align: center;
+    clear: both;
+    flex-shrink: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+nav a:hover {
+    background-color: #0cdf16;
+}
+
+/* Contenedor principal del contenido */
+.contenido-principal {
+    display: flex;
+    flex: 1;
+    min-height: 400px;
+}
+
+/* Aside */
+aside {
+    background-color: #fa9600;
+    width: 200px;
+    padding: 20px;
+    color: white;
+    border-radius: 20px;
+    margin: 5px;
+    flex-shrink: 0;
+}
+
+aside p {
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 8px;
+    border-radius: 10px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.1em;
+}
+
+aside ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+aside li {
+    margin-bottom: 8px;
+    padding: 8px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    transition: background-color 0.3s;
+    text-align: center;
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 500;
+}
+
+aside li:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Section */
+section {
+    background-color: white;
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+section h1 {
+    color: #000000;
+    margin-bottom: 20px;
+    font-size: 2.2em;
+    border-bottom: 2px solid #ff9100;
+    padding-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+/* Centrar títulos h2 y h3 dentro de section */
+section h2,
+section h3 {
+    text-align: center;
+}
+
+section h2 {
+    color: #1421dc;
+    margin: 15px 0 10px 0;
+    font-size: 1.8em;
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-weight: 600;
+}
+
+section h3 {
+    color: #c02a16;
+    margin: 12px 0 8px 0;
+    font-size: 1.4em;
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-weight: 600;
+}
+
+section p {
+    margin-bottom: 10px;
+    color: #555;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.05em;
+    line-height: 1.7;
+}
+
+section article {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    border-left: 4px solid #0c10f1;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #8B4513, #D2691E, #CD853F);
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 5px;
+    flex-shrink: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 500;
+}
+
+/* Iconos de redes sociales */
+.iconos-redes {
+    margin: 12px 0 15px 0;
+    text-align: center;
+}
+
+.iconos-redes a {
+    display: inline-block;
+    margin: 0 15px;
+    transition: transform 0.3s;
+}
+
+.iconos-redes a:hover {
+    transform: scale(1.1);
+}
+
+.iconos-redes img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #666;
+}
+
+/* Estilos específicos para Biografía */
+.biografia-info {
+    background-color: #e8f4f8;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.biografia-info h3 {
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    color: #1421dc;
+}
+
+/* Estilos para videos en Obras */
+.videos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.video-item {
+    width: 48%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.video-item h3 {
+    margin-bottom: 10px;
+    color: #2529e9;
+    font-size: 1.3em;
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+}
+
+.video-item iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Estilos para tablas */
+table {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+th {
+    font-weight: 600 !important;
+}
+
+/* Estilos para elementos de Bootstrap */
+.carousel-caption h5,
+.carousel-caption p {
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+}
+
+.modal-title {
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-weight: 600;
+}
+
+.modal-body {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.blockquote {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    #contenedor {
+        width: 95%;
+    }
+    
+    .contenido-principal {
+        flex-direction: column;
+    }
+    
+    aside {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .video-item {
+        width: 100%;
+    }
+    
+    section h1 {
+        font-size: 1.8em;
+    }
+    
+    section h2 {
+        font-size: 1.5em;
+    }
+    
+    #slogan {
+        font-size: 24px;
+    }
+}
+
+/* Eliminar espacios entre secciones */
+.contenido-principal {
+    margin: 0;
+    min-height: auto;
+}
+
+section {
+    margin: 0;
+    padding: 15px;
+    border-radius: 0;
+}
+
+aside {
+    margin: 0;
+    border-radius: 0;
+}
+
+footer {
+    margin: 0;
+    border-radius: 0;
+    padding: 10px 20px;
+}
+
+/* Reducir espacios internos */
+section article {
+    margin-bottom: 10px;
+    padding: 15px;
+}
+
+.biografia-info {
+    margin: 5px 0;
+}
+
+.videos-container {
+    margin: 10px 0;
+}
+
+.video-item {
+    margin-bottom: 15px;
+}
+
+.iconos-redes {
+    margin: 8px 0 10px 0;
+}
+
+/* Ajustar header y nav */
+header {
+    margin-bottom: 0;
+}
+
+nav {
+    margin: 0;
+}
+
+/* Estilos para el navbar de Bootstrap */
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 600;
+    padding: 10px 20px !important;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: #0cdf16 !important;
+    color: white !important;
+}
+
+.navbar-toggler {
+    border: 2px solid white;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Estilos para el dropdown */
+.dropdown-menu {
+    background-color: #2529e9 !important;
+    border: none;
+    border-radius: 5px;
+}
+
+.dropdown-item {
+    color: white !important;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #0cdf16 !important;
+    color: white !important;
+}

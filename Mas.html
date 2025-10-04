@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadisticas - Beethoven</title>
+    <meta name="description" content="Información adicional sobre Beethoven">
+    <meta name="keywords" content="Beethoven, datos, tabla, información">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div id="contenedor">
+<header>
+    <div id="logo">
+        <img src="logo.jpg" alt="Logo" width="200" height="200">
+    </div>
+    <div id="slogan">
+        <p>"EL MEJOR COMPOSITOR DE LA MÚSICA CLASICA"</p>
+    </div>
+</header>
+    
+<!-- Navbar Bootstrap CORREGIDO -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #2529e9;">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Biografia.html">Biografía</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Galeria.html">Galería</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Obras.html">Obras</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Más
+            </a>
+        <ul class="dropdown-menu">
+        <li><a class="dropdown-item active" href="Mas.html">Estadisticas</a></li>
+        <li><a class="dropdown-item" href="Reconocimientos.html">Reconocimientos</a></li>
+        </ul>
+        </li>
+        </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="contenido-principal">
+<aside>
+    <p>En esta seccion puedes encontrar algunas de las estadisticas mas importantes del genio
+    Beethoven incluyendo algunos datos curiosos de su vida.
+    </p>
+    <div class="aside-imagen">
+        <img src="Beethoven3.jpeg" alt="Manuscrito de Beethoven" width="150">
+        <p class="pie-foto">TOCANDO EL VIOLIN</p>
+    </div>
+</aside>
+        
+<section>
+        <h1>INFORMACIÓN ADICIONAL SOBRE BEETHOVEN</h1>
+    <article>
+    <h2>DATOS Y ESTADÍSTICAS DEL GENIO</h2>
+    <p>En esta sección encontrarás información adicional sobre la vida y obra de Beethoven, incluyendo una tabla con sus principales composiciones y datos curiosos sobre su legado musical.</p>
+                
+<!-- Tabla Bootstrap -->
+    <h3 class="mt-4">PRINCIPALES OBRAS DE BEETHOVEN</h3>
+    <div class="table-responsive">
+    <table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th scope="col">Año</th>
+            <th scope="col">Obra</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Opus</th>
+            <th scope="col">Duración (aprox.)</th>
+        </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>1808</td>
+        <td>Sinfonía No. 5</td>
+        <td>Sinfonía</td>
+        <td>Op. 67</td>
+        <td>30-40 min</td>
+    </tr>
+    <tr>
+        <td>1824</td>
+        <td>Sinfonía No. 9</td>
+        <td>Sinfonía</td>
+        <td>Op. 125</td>
+        <td>60-70 min</td>
+    </tr>
+    <tr>
+        <td>1801</td>
+        <td>Sonata Claro de Luna</td>
+        <td>Sonata para piano</td>
+        <td>Op. 27 No. 2</td>
+        <td>15 min</td>
+    </tr>
+    <tr>
+        <td>1810</td>
+        <td>Para Elisa</td>
+        <td>Bagatela</td>
+        <td>WoO 59</td>
+        <td>3 min</td>
+    </tr>
+    <tr>
+        <td>1806</td>
+        <td>Concierto para Violín</td>
+        <td>Concierto</td>
+        <td>Op. 61</td>
+        <td>40 min</td>
+    </tr>
+    <tr>
+        <td>1825-1826</td>
+        <td>Cuartetos de Cuerda</td>
+        <td>Música de cámara</td>
+        <td>Op. 130-133, 135</td>
+        <td>30-50 min c/u</td>
+    </tr>
+    </tbody>
+    </table>
+</div>
+                
+<!-- Botón para abrir el modal -->
+        <div class="text-center mt-4">
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal">
+        Ver Información Adicional
+        </button>
+        </div>
+    </article>
+</section>
+</div>
+    
+<!-- Modal Bootstrap -->
+<div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+    <div class="modal-content">
+    <div class="modal-header">
+        <h5 class="modal-title" id="infoModalLabel">DATOS CURIOSOS SOBRE BEETHOVEN</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body">
+        <h6>Pérdida de Audición</h6>
+        <p>Beethoven comenzó a perder la audición alrededor de los 26 años, y para 1814 ya estaba completamente sordo. A pesar de esto, continuó componiendo algunas de sus obras más importantes.</p>
+                    
+        <h6>Método de Composición</h6>
+        <p>Cuando ya no podía escuchar, Beethoven usaba un método especial: colocaba un lápiz en su boca y lo apoyaba en el piano para sentir las vibraciones de las notas.</p>
+                    
+        <h6>Legado Musical</h6>
+        <p>Beethoven compuso 9 sinfonías, 5 conciertos para piano, 32 sonatas para piano, 16 cuartetos de cuerda y muchas otras obras que revolucionaron la música clásica.</p>
+                    
+        <h6>Influencia</h6>
+        <p>Es considerado una figura crucial en la transición entre el Clasicismo y el Romanticismo en la música, y su obra influyó en compositores como Brahms, Wagner y Mahler.</p>
+    </div>
+    <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+    </div>
+        </div>
+    </div>
+</div>
+    
+    <footer>
+        <div class="iconos-redes">
+            <a href="https://www.youtube.com/watch?v=dhzIMZvYgaA" target="_blank">
+                <img src="Youtube.png" alt="YouTube">
+            </a>
+            <a href="https://open.spotify.com/intl-es/artist/2wOqMjp9TyABvtHdOSOTUS" target="_blank">
+                <img src="Spotify.png" alt="Spotify">
+            </a>
+            <a href="https://www.britannica.com/biography/Ludwig-van-Beethoven" target="_blank">
+                <img src="images.jpeg" alt="Britannica">
+            </a>
+        </div>
+        <p><strong>Alumno:</strong> Joel Eduardo Hernandez Aleman |
+        <strong>#Control:</strong> 23690172 |
+        <strong>Grupo:</strong> U |
+        <strong>Carrera:</strong> Ingeniería en Sistemas Computacionales |
+        <strong>Semestre:</strong> 5°</p>
+    </footer>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

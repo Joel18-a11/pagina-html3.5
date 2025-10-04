@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reconocimientos - Beethoven</title>
+    <meta name="description" content="Reconocimientos y logros de Beethoven">
+    <meta name="keywords" content="Beethoven, reconocimientos, premios, logros">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div id="contenedor">
+<header>
+    <div id="logo">
+        <img src="logo.jpg" alt="Logo" width="200" height="200">
+    </div>
+    <div id="slogan">
+        <p>"EL MEJOR COMPOSITOR DE LA MÚSICA CLASICA"</p>
+    </div>
+</header>
+    
+<!-- Navbar Bootstrap -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #2529e9;">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Biografia.html">Biografía</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Galeria.html">Galería</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="Obras.html">Obras</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Más
+            </a>
+        <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="Mas.html">Estadisticas</a></li>
+        <li><a class="dropdown-item active" href="Reconocimientos.html">Reconocimientos</a></li>
+        </ul>
+        </li>
+        </ul>
+    </div>
+    </div>
+</nav>
+
+<div class="contenido-principal">
+<aside>
+    <p>Si gustas en conocer sus grandes logros estas en el lugar indicado en esta seccion puedes
+    ver sus reconocimientos mas importantes que marcaron su gran legado en la musica clasica.
+    </p>
+    <div class="aside-imagen">
+    <img src="Beethoven4.jpeg" alt="Casa de Beethoven" width="150">
+    <p class="pie-foto">UN GENIO MUSICAL</p>
+    </div>
+</aside>
+        
+<section>
+    <h1>RECONOCIMIENTOS DE BEETHOVEN</h1>
+        <article>
+    <h2>HONORES Y LEGADO DEL GENIO MUSICAL</h2>
+    <p>Ludwig van Beethoven recibió numerosos reconocimientos tanto en vida como después de su muerte. Su legado musical ha trascendido siglos y continúa siendo celebrado en todo el mundo.</p>
+                
+<!-- Tabla de Reconocimientos -->
+    <h3 class="mt-4">PRINCIPALES RECONOCIMIENTOS Y HONORES</h3>
+    <div class="table-responsive">
+    <table class="table table-striped table-hover">
+    <thead class="table-dark">
+    <tr>
+        <th scope="col">Año</th>
+        <th scope="col">Reconocimiento</th>
+        <th scope="col">Tipo</th>
+        <th scope="col">Descripción</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>1814</td>
+        <td>Ciudadano Honorario de Viena</td>
+        <td>Honor Cívico</td>
+        <td>Reconocimiento por sus contribuciones a la cultura musical de Viena</td>
+    </tr>
+    <tr>
+        <td>1824</td>
+        <td>Academia Sueca de Música</td>
+        <td>Membresía Honoraria</td>
+        <td>Miembro honorario de la prestigiosa academia musical</td>
+    </tr>
+    <tr>
+        <td>1845</td>
+        <td>Monumento en Bonn</td>
+        <td>Homenaje Póstumo</td>
+        <td>Primer monumento público dedicado a Beethoven en su ciudad natal</td>
+    </tr>
+    <tr>
+        <td>1970</td>
+        <td>Sello Conmemorativo</td>
+        <td>Homenaje Postal</td>
+        <td>Alemania emitió un sello postal en su honor por el bicentenario de su nacimiento</td>
+    </tr>
+    <tr>
+        <td>1977</td>
+        <td>Voyager Golden Record</td>
+        <td>Reconocimiento Cósmico</td>
+        <td>Su música fue incluida en el disco de oro de la sonda Voyager</td>
+    </tr>
+    <tr>
+        <td>2002</td>
+        <td>Salón de la Fama de los Compositores Clásicos</td>
+        <td>Inducción Póstuma</td>
+        <td>Incluido en el prestigioso salón de la fama de compositores</td>
+    </tr>
+    </tbody>
+    </table>
+</div>
+                
+<!-- Botón para abrir el modal -->
+    <div class="text-center mt-4">
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#fraseModal">
+        Ver Frase Inspiradora de Beethoven
+        </button>
+    </div>
+    </article>
+    </section>
+</div>
+    
+<!-- Modal con frase de Beethoven -->
+<div class="modal fade" id="fraseModal" tabindex="-1" aria-labelledby="fraseModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+    <div class="modal-content">
+    <div class="modal-header">
+        <h5 class="modal-title" id="fraseModalLabel">Frase de Beethoven</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body text-center">
+        <blockquote class="blockquote">
+        <p class="mb-0">"La música es una revelación más alta que ninguna filosofía."</p>
+        <footer class="blockquote-footer mt-2">Ludwig van Beethoven</footer>
+        </blockquote>
+    </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+</div>
+    
+    <footer>
+        <div class="iconos-redes">
+            <a href="https://www.youtube.com/watch?v=dhzIMZvYgaA" target="_blank">
+                <img src="Youtube.png" alt="YouTube">
+            </a>
+            <a href="https://open.spotify.com/intl-es/artist/2wOqMjp9TyABvtHdOSOTUS" target="_blank">
+                <img src="Spotify.png" alt="Spotify">
+            </a>
+            <a href="https://www.britannica.com/biography/Ludwig-van-Beethoven" target="_blank">
+                <img src="images.jpeg" alt="Britannica">
+            </a>
+        </div>
+        <p><strong>Alumno:</strong> Joel Eduardo Hernandez Aleman |
+        <strong>#Control:</strong> 23690172 |
+        <strong>Grupo:</strong> U |
+        <strong>Carrera:</strong> Ingeniería en Sistemas Computacionales |
+        <strong>Semestre:</strong> 5°</p>
+    </footer>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
